@@ -1,0 +1,1 @@
+**© 2020 Sebastian A. Snoer** • This wiki is a community effort. If you find information out of date or want to add some more in-depth explanations, you are very welcome to do the necessary changes.
